@@ -1,0 +1,1523 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CiteLoom — Free SEO, Schema, Sitemap &amp; AI Search Toolkit</title>
+  <meta name="description" content="CiteLoom is a free SEO and AI search toolkit. Preview Google SERPs, build valid JSON-LD schema, generate sitemap.xml, robots.txt, and llms.txt, and plan topic clusters." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="author" content="CiteLoom" />
+  <meta name="theme-color" content="#4f46e5" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Cpath d='M7 10h18M7 16h11M7 22h18' stroke='white' stroke-width='2.6' stroke-linecap='round'/%3E%3Ccircle cx='23' cy='16' r='2.4' fill='white'/%3E%3C/svg%3E" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:url" content="https://citeloom.app/" />
+  <meta property="og:title" content="CiteLoom — Free SEO, Schema, Sitemap &amp; AI Search Toolkit" />
+  <meta property="og:description" content="Rank higher in Google Search and AI Overviews with instant SERP previews, valid JSON-LD schema, sitemap.xml, robots.txt, llms.txt, and topical clusters." />
+  <meta property="og:site_name" content="CiteLoom" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="CiteLoom — Free SEO, Schema, Sitemap &amp; AI Search Toolkit" />
+  <meta name="twitter:description" content="Build Google-ready meta tags, JSON-LD schema, sitemap.xml, robots.txt, llms.txt, and topical clusters in seconds." />
+
+  <!-- Canonical & Hreflang: replace citeloom.app with your live HTTPS domain when publishing -->
+  <link rel="canonical" href="https://citeloom.app/" />
+  <link rel="alternate" hreflang="en" href="https://citeloom.app/" />
+  <link rel="alternate" hreflang="x-default" href="https://citeloom.app/" />
+
+  <!-- Fonts & Tailwind CSS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'sans-serif'],
+            mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace']
+          },
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              200: '#c7d2fe',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca',
+              900: '#312e81'
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Structured Data: WebSite + Organization + BreadcrumbList + WebApplication + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://citeloom.app/#organization",
+        "name": "CiteLoom",
+        "url": "https://citeloom.app/",
+        "description": "Independent web utility suite for technical SEO, structured data, and AI search readiness."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://citeloom.app/#website",
+        "url": "https://citeloom.app/",
+        "name": "CiteLoom",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://citeloom.app/#organization" },
+        "description": "Free browser-based SEO and AI search toolkit for Google indexing readiness."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://citeloom.app/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://citeloom.app/"
+          }
+        ]
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://citeloom.app/#app",
+        "name": "CiteLoom",
+        "url": "https://citeloom.app/",
+        "applicationCategory": "SEOApplication",
+        "operatingSystem": "All",
+        "browserRequirements": "Requires JavaScript enabled in a modern web browser.",
+        "isAccessibleForFree": true,
+        "publisher": { "@id": "https://citeloom.app/#organization" },
+        "description": "Free client-side SEO and AI search optimization suite featuring a Google SERP & Meta Tag Previewer, JSON-LD Schema Builder, llms.txt, robots.txt and sitemap.xml Generator, and Query Fan-Out Cluster Planner.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://citeloom.app/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is llms.txt?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A concise Markdown directory at /llms.txt that helps AI systems understand your brand, key tool pages, and authoritative documentation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I list this site in Google?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Host this file on HTTPS (Cloudflare Pages, Netlify, or Vercel), update the canonical URL to your domain, verify ownership in Google Search Console, and submit your sitemap."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my data kept private?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. All generators run locally in your browser without sending your URLs, keywords, or schema data to any external server."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    html, body {
+      overflow-x: hidden;
+      font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+    }
+    .grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(99, 102, 241, 0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(99, 102, 241, 0.06) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+    .dark .grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(129, 140, 248, 0.07) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(129, 140, 248, 0.07) 1px, transparent 1px);
+    }
+    .tab-panel {
+      display: none;
+    }
+    .tab-panel.active {
+      display: block;
+      animation: fadeSlide 0.2s ease-out;
+    }
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .code-box {
+      scrollbar-width: thin;
+    }
+    .toast-enter {
+      animation: toastIn 0.22s ease-out forwards;
+    }
+    @keyframes toastIn {
+      from { opacity: 0; transform: translateY(12px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased min-h-screen flex flex-col">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:px-4 focus:py-2 focus:rounded-lg focus:bg-indigo-600 focus:text-white focus:text-sm focus:font-semibold">Skip to main content</a>
+  <noscript>
+    <div class="bg-amber-50 text-amber-900 border-b border-amber-200 px-4 py-3 text-sm text-center">
+      <strong>CiteLoom</strong> is a free SEO and AI search toolkit (Google SERP &amp; meta tag previewer, JSON-LD schema builder, sitemap.xml / robots.txt / llms.txt generator, and topic cluster planner). Enable JavaScript to use the interactive tools.
+    </div>
+  </noscript>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 border-b border-slate-200/80 dark:border-slate-800/80 bg-white/85 dark:bg-slate-950/85 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <button type="button" data-nav="overview" class="flex items-center gap-2.5 text-left group shrink-0">
+        <span class="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center shadow-sm group-hover:bg-indigo-700 transition-colors">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 7h16" />
+            <path d="M4 12h10" />
+            <path d="M4 17h16" />
+            <circle cx="19" cy="12" r="2.2" fill="currentColor" stroke="none" />
+          </svg>
+        </span>
+        <span class="flex flex-col leading-tight">
+          <span class="text-base font-extrabold tracking-tight text-slate-900 dark:text-white">CiteLoom</span>
+          <span class="text-[11px] font-medium text-indigo-600 dark:text-indigo-400">AI Search &amp; SEO Suite</span>
+        </span>
+      </button>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-1 bg-slate-100 dark:bg-slate-900 p-1 rounded-xl border border-slate-200/70 dark:border-slate-800" aria-label="Primary navigation">
+        <button type="button" data-nav="overview" class="nav-btn px-3 py-1.5 rounded-lg text-sm font-medium transition-colors whitespace-nowrap">Overview</button>
+        <button type="button" data-nav="serp" class="nav-btn px-3 py-1.5 rounded-lg text-sm font-medium transition-colors whitespace-nowrap">SERP &amp; Meta</button>
+        <button type="button" data-nav="schema" class="nav-btn px-3 py-1.5 rounded-lg text-sm font-medium transition-colors whitespace-nowrap">JSON-LD Schema</button>
+        <button type="button" data-nav="llms" class="nav-btn px-3 py-1.5 rounded-lg text-sm font-medium transition-colors whitespace-nowrap">llms.txt &amp; Robots</button>
+        <button type="button" data-nav="cluster" class="nav-btn px-3 py-1.5 rounded-lg text-sm font-medium transition-colors whitespace-nowrap">Topic Clusters</button>
+      </nav>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <button type="button" id="themeToggle" class="p-2 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" aria-label="Toggle dark mode">
+          <i data-lucide="moon" class="w-4 h-4 dark:hidden"></i>
+          <i data-lucide="sun" class="w-4 h-4 hidden dark:block"></i>
+        </button>
+        <button type="button" id="mobileMenuBtn" class="md:hidden p-2 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" aria-label="Open navigation menu" aria-expanded="false">
+          <i data-lucide="menu" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-4 py-3">
+      <div class="flex flex-col gap-1">
+        <button type="button" data-nav="overview" class="mobile-nav-btn text-left px-3 py-2 rounded-lg text-sm font-medium">Overview</button>
+        <button type="button" data-nav="serp" class="mobile-nav-btn text-left px-3 py-2 rounded-lg text-sm font-medium">SERP &amp; Meta Preview</button>
+        <button type="button" data-nav="schema" class="mobile-nav-btn text-left px-3 py-2 rounded-lg text-sm font-medium">JSON-LD Schema Builder</button>
+        <button type="button" data-nav="llms" class="mobile-nav-btn text-left px-3 py-2 rounded-lg text-sm font-medium">llms.txt &amp; Robots.txt</button>
+        <button type="button" data-nav="cluster" class="mobile-nav-btn text-left px-3 py-2 rounded-lg text-sm font-medium">Topic Cluster Planner</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="flex-1">
+    <!-- Hero / Overview Tab -->
+    <section id="tab-overview" class="tab-panel active">
+      <div class="grid-bg border-b border-slate-200/80 dark:border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+          <div class="max-w-3xl">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 dark:bg-indigo-950/60 border border-indigo-200 dark:border-indigo-800/70 text-indigo-700 dark:text-indigo-300 text-xs font-semibold mb-5">
+              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+              Built for 2026 Google Search &amp; AI Overviews
+            </div>
+            <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.12]">
+              Build technical SEO &amp; AI visibility assets that actually rank.
+            </h1>
+            <p class="mt-4 text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl">
+              Static blogs lose clicks to AI Overviews. Free interactive utility sites win traffic, backlinks, and citations. Use CiteLoom to generate error-free meta tags, valid JSON-LD schema, <code class="font-mono text-sm px-1.5 py-0.5 rounded bg-slate-200/70 dark:bg-slate-800">llms.txt</code> files, and query fan-out clusters in seconds.
+            </p>
+            <div class="mt-7 flex flex-wrap items-center gap-3">
+              <button type="button" data-nav="serp" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold shadow-sm transition-colors">
+                <i data-lucide="search" class="w-4 h-4"></i>
+                Open SERP Previewer
+              </button>
+              <button type="button" data-nav="llms" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200 text-sm font-semibold transition-colors">
+                <i data-lucide="file-code-2" class="w-4 h-4"></i>
+                Generate llms.txt
+              </button>
+            </div>
+          </div>
+
+          <!-- Metric Badges -->
+          <div class="mt-10 grid grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+              <p class="text-xs font-medium text-slate-500 dark:text-slate-400">Built-In Tools</p>
+              <p class="mt-1 text-2xl font-bold text-slate-900 dark:text-white">4 Pro Studios</p>
+              <p class="mt-0.5 text-xs text-emerald-600 dark:text-emerald-400">100% browser-side, zero lag</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+              <p class="text-xs font-medium text-slate-500 dark:text-slate-400">On-Page Schema</p>
+              <p class="mt-1 text-2xl font-bold text-slate-900 dark:text-white">JSON-LD Ready</p>
+              <p class="mt-0.5 text-xs text-slate-500 dark:text-slate-400">WebApp + FAQPage included</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+              <p class="text-xs font-medium text-slate-500 dark:text-slate-400">Core Web Vitals</p>
+              <p class="mt-1 text-2xl font-bold text-slate-900 dark:text-white">Single File</p>
+              <p class="mt-0.5 text-xs text-slate-500 dark:text-slate-400">No heavy bundles or bloat</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+              <p class="text-xs font-medium text-slate-500 dark:text-slate-400">Launch Checklist</p>
+              <p class="mt-1 text-2xl font-bold text-indigo-600 dark:text-indigo-400" id="overviewChecklistPct">0%</p>
+              <p class="mt-0.5 text-xs text-slate-500 dark:text-slate-400" id="overviewChecklistCount">0 of 7 steps done</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tool Grid -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6">
+          <div>
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">SEO &amp; AI Visibility Suite</h2>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Select any tool below to generate production-ready code with instant copy and file download.</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <button type="button" data-nav="serp" class="text-left group p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-400 dark:hover:border-indigo-500 shadow-sm hover:shadow-md transition-all">
+            <div class="w-11 h-11 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 flex items-center justify-center mb-4">
+              <i data-lucide="layout-template" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors">Meta &amp; SERP Preview Lab</h3>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Preview how your site appears on Google Desktop, Mobile, and social cards. Validate title and description length, check keyword placement, and export complete HTML <code class="font-mono text-xs">&lt;head&gt;</code> tags.</p>
+            <span class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-indigo-600 dark:text-indigo-400">Launch tool <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+          </button>
+
+          <button type="button" data-nav="schema" class="text-left group p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-emerald-400 dark:hover:border-emerald-500 shadow-sm hover:shadow-md transition-all">
+            <div class="w-11 h-11 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mb-4">
+              <i data-lucide="braces" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors">JSON-LD Schema Builder</h3>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Build syntax-verified Schema.org markup for <code class="font-mono text-xs">WebApplication</code>, <code class="font-mono text-xs">FAQPage</code>, <code class="font-mono text-xs">Article</code>, and <code class="font-mono text-xs">Organization</code> to unlock rich results and clear entity signals.</p>
+            <span class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-600 dark:text-emerald-400">Launch tool <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+          </button>
+
+          <button type="button" data-nav="llms" class="text-left group p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-violet-400 dark:hover:border-violet-500 shadow-sm hover:shadow-md transition-all">
+            <div class="w-11 h-11 rounded-xl bg-violet-50 dark:bg-violet-950/60 text-violet-600 dark:text-violet-400 flex items-center justify-center mb-4">
+              <i data-lucide="bot" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-violet-600 dark:group-hover:text-violet-400 transition-colors">llms.txt &amp; Robots.txt Generator</h3>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Generate a clean <code class="font-mono text-xs">/llms.txt</code> directory for AI assistants and configure <code class="font-mono text-xs">/robots.txt</code> crawler permissions for Googlebot, GPTBot, ClaudeBot, and PerplexityBot.</p>
+            <span class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-violet-600 dark:text-violet-400">Launch tool <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+          </button>
+
+          <button type="button" data-nav="cluster" class="text-left group p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-amber-400 dark:hover:border-amber-500 shadow-sm hover:shadow-md transition-all">
+            <div class="w-11 h-11 rounded-xl bg-amber-50 dark:bg-amber-950/60 text-amber-600 dark:text-amber-400 flex items-center justify-center mb-4">
+              <i data-lucide="network" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-amber-600 dark:group-hover:text-amber-400 transition-colors">Query Fan-Out &amp; Cluster Planner</h3>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Expand any core topic into topical clusters and fan-out sub-queries across informational, comparison, how-to, and FAQ intents. Export directly to CSV or Markdown.</p>
+            <span class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-amber-600 dark:text-amber-400">Launch tool <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+          </button>
+        </div>
+
+        <!-- Interactive Google Ranking & Launch Checklist -->
+        <div class="mt-10 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 shadow-sm">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
+            <div>
+              <h2 class="text-lg font-bold text-slate-900 dark:text-white">Google Listing &amp; Ranking Checklist</h2>
+              <p class="text-sm text-slate-500 dark:text-slate-400">Track every technical step before and after deploying your site. Progress saves automatically in your browser.</p>
+            </div>
+            <button type="button" id="resetChecklistBtn" class="text-xs font-medium text-slate-500 hover:text-slate-800 dark:hover:text-slate-200 underline underline-offset-2 shrink-0 self-start sm:self-center">Reset checklist</button>
+          </div>
+          <div class="w-full h-2.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden mb-5">
+            <div id="checklistProgressBar" class="h-full bg-indigo-600 rounded-full transition-all duration-300" style="width: 0%;"></div>
+          </div>
+          <ul id="checklistItems" class="grid grid-cols-1 md:grid-cols-2 gap-3"></ul>
+        </div>
+
+        <!-- FAQ Section (matches JSON-LD) -->
+        <div class="mt-10 rounded-2xl bg-slate-100/80 dark:bg-slate-900/60 border border-slate-200/80 dark:border-slate-800 p-6">
+          <h2 class="text-lg font-bold text-slate-900 dark:text-white mb-4">Frequently Asked Questions</h2>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-5 text-sm">
+            <div>
+              <h3 class="font-semibold text-slate-900 dark:text-white">What is llms.txt?</h3>
+              <p class="mt-1.5 text-slate-600 dark:text-slate-400 leading-relaxed">A concise Markdown directory at <code class="font-mono text-xs">/llms.txt</code> that helps AI systems understand your brand, key tool pages, and authoritative documentation.</p>
+            </div>
+            <div>
+              <h3 class="font-semibold text-slate-900 dark:text-white">How do I list this site in Google?</h3>
+              <p class="mt-1.5 text-slate-600 dark:text-slate-400 leading-relaxed">Host this file on HTTPS (Cloudflare Pages, Netlify, or Vercel), update the canonical URL to your domain, verify ownership in Google Search Console, and submit your sitemap.</p>
+            </div>
+            <div>
+              <h3 class="font-semibold text-slate-900 dark:text-white">Is my data kept private?</h3>
+              <p class="mt-1.5 text-slate-600 dark:text-slate-400 leading-relaxed">Yes. All generators run locally in your browser without sending your URLs, keywords, or schema data to any external server.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- E-E-A-T / About, Methodology & Privacy (visible for Google quality raters & users) -->
+        <section aria-labelledby="eeat-heading" class="mt-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 shadow-sm">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm">
+            <div>
+              <h2 id="eeat-heading" class="text-base font-bold text-slate-900 dark:text-white">About &amp; Standards</h2>
+              <p class="mt-2 text-slate-600 dark:text-slate-400 leading-relaxed">CiteLoom follows Google Search Essentials, Schema.org JSON-LD specifications, W3C HTML5 semantics, and accessibility best practices (skip navigation, labeled landmarks, keyboard focus, and contrast-safe colors).</p>
+            </div>
+            <div>
+              <h2 class="text-base font-bold text-slate-900 dark:text-white">Privacy &amp; Data Policy</h2>
+              <p class="mt-2 text-slate-600 dark:text-slate-400 leading-relaxed">Zero account required, zero third-party ad trackers, and zero server uploads. All SEO files and previews are generated locally in your browser. Only your launch checklist and theme preference are stored on your device.</p>
+            </div>
+            <div>
+              <h2 class="text-base font-bold text-slate-900 dark:text-white">Indexing Requirements Note</h2>
+              <p class="mt-2 text-slate-600 dark:text-slate-400 leading-relaxed">HTML metadata alone cannot register a domain. To appear in Google Search, publish this file on an HTTPS custom domain, replace <code class="font-mono text-xs">citeloom.app</code> with your live URL, upload the generated <code class="font-mono text-xs">robots.txt</code> and <code class="font-mono text-xs">sitemap.xml</code>, and verify ownership in Google Search Console.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- Tab 2: SERP & Meta Tag Previewer -->
+    <section id="tab-serp" class="tab-panel">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+        <div class="mb-6">
+          <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Meta &amp; SERP Preview Lab</h2>
+          <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Craft high-CTR titles and meta descriptions, preview Google Search &amp; social cards live, and export clean HTML tags.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- Inputs -->
+          <div class="lg:col-span-5 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm space-y-4">
+            <div>
+              <div class="flex justify-between items-center mb-1">
+                <label for="serpTitle" class="text-sm font-medium text-slate-700 dark:text-slate-300">Page Title</label>
+                <span id="titleCount" class="text-xs font-mono text-slate-500">0 / 60</span>
+              </div>
+              <input id="serpTitle" type="text" value="CiteLoom — Free AI Search, Schema & SEO Toolkit" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none" />
+              <div class="mt-1.5 h-1.5 w-full bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
+                <div id="titleBar" class="h-full bg-emerald-500 transition-all" style="width: 75%;"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between items-center mb-1">
+                <label for="serpDesc" class="text-sm font-medium text-slate-700 dark:text-slate-300">Meta Description</label>
+                <span id="descCount" class="text-xs font-mono text-slate-500">0 / 160</span>
+              </div>
+              <textarea id="serpDesc" rows="3" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none resize-none">Build error-free meta tags, JSON-LD schema, llms.txt, robots.txt, and topical clusters in seconds. Free browser-based SEO toolkit.</textarea>
+              <div class="mt-1.5 h-1.5 w-full bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
+                <div id="descBar" class="h-full bg-emerald-500 transition-all" style="width: 78%;"></div>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="serpSiteName" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1">Site / Brand Name</label>
+                <input id="serpSiteName" type="text" value="CiteLoom" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm focus:ring-2 focus:ring-indigo-500 outline-none" />
+              </div>
+              <div>
+                <label for="serpKeyword" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1">Focus Keyword</label>
+                <input id="serpKeyword" type="text" value="SEO toolkit" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm focus:ring-2 focus:ring-indigo-500 outline-none" />
+              </div>
+            </div>
+
+            <div>
+              <label for="serpUrl" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1">Canonical Page URL</label>
+              <input id="serpUrl" type="url" value="https://citeloom.app/tools" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm focus:ring-2 focus:ring-indigo-500 outline-none" />
+            </div>
+
+            <div>
+              <label for="serpOgImage" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1">Social Preview Image URL (optional)</label>
+              <input id="serpOgImage" type="url" placeholder="https://citeloom.app/og-cover.png" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm focus:ring-2 focus:ring-indigo-500 outline-none" />
+            </div>
+
+            <!-- Live Audit Badges -->
+            <div class="pt-2 border-t border-slate-200 dark:border-slate-800">
+              <p class="text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400 mb-2">Live On-Page Checks</p>
+              <div id="serpAudit" class="flex flex-wrap gap-2 text-xs"></div>
+            </div>
+          </div>
+
+          <!-- Previews & Output -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm">
+              <div class="flex items-center justify-between gap-3 mb-4">
+                <span class="text-sm font-semibold text-slate-700 dark:text-slate-200">Live Preview</span>
+                <div class="inline-flex rounded-lg bg-slate-100 dark:bg-slate-800 p-0.5 border border-slate-200 dark:border-slate-700">
+                  <button type="button" data-preview-mode="desktop" class="preview-mode-btn px-2.5 py-1 rounded-md text-xs font-medium bg-white dark:bg-slate-900 shadow-sm text-slate-900 dark:text-white">Google Desktop</button>
+                  <button type="button" data-preview-mode="mobile" class="preview-mode-btn px-2.5 py-1 rounded-md text-xs font-medium text-slate-600 dark:text-slate-400">Mobile</button>
+                  <button type="button" data-preview-mode="social" class="preview-mode-btn px-2.5 py-1 rounded-md text-xs font-medium text-slate-600 dark:text-slate-400">Social Card</button>
+                </div>
+              </div>
+
+              <div id="serpPreviewBox" class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950"></div>
+            </div>
+
+            <!-- Generated HTML Meta Output -->
+            <div class="bg-slate-900 text-slate-100 rounded-2xl border border-slate-800 overflow-hidden shadow-sm">
+              <div class="flex items-center justify-between px-4 py-3 border-b border-slate-800 bg-slate-950/60">
+                <span class="text-xs font-mono text-slate-300">&lt;head&gt; HTML Meta Tags</span>
+                <div class="flex items-center gap-2">
+                  <button type="button" id="copyMetaBtn" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-medium transition-colors">
+                    <i data-lucide="copy" class="w-3.5 h-3.5"></i> Copy HTML
+                  </button>
+                  <button type="button" id="downloadMetaBtn" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-medium transition-colors">
+                    <i data-lucide="download" class="w-3.5 h-3.5"></i> Download
+                  </button>
+                </div>
+              </div>
+              <pre id="metaCodeOutput" class="code-box p-4 text-xs font-mono text-emerald-300 overflow-x-auto leading-relaxed whitespace-pre"></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 3: JSON-LD Schema Builder -->
+    <section id="tab-schema" class="tab-panel">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+        <div class="mb-6">
+          <h2 class="text-2xl font-bold text-slate-900 dark:text-white">JSON-LD Schema Builder</h2>
+          <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Generate valid, Google-compliant Schema.org structured data to help search engines and AI models understand your site.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <div class="lg:col-span-6 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm space-y-4">
+            <div>
+              <label for="schemaType" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1">Schema Type</label>
+              <select id="schemaType" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm focus:ring-2 focus:ring-indigo-500 outline-none">
+                <option value="WebApplication">WebApplication (Tool / SaaS)</option>
+                <option value="FAQPage">FAQPage (Rich Answers)</option>
+                <option value="Article">Article / Guide</option>
+                <option value="Organization">Organization / Brand</option>
+              </select>
+            </div>
+
+            <div id="schemaDynamicFields" class="space-y-4"></div>
+          </div>
+
+          <div class="lg:col-span-6 flex flex-col">
+            <div class="bg-slate-900 text-slate-100 rounded-2xl border border-slate-800 overflow-hidden shadow-sm flex-1 flex flex-col">
+              <div class="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-slate-800 bg-slate-950/60">
+                <div class="flex items-center gap-2">
+                  <span class="text-xs font-mono text-slate-300">application/ld+json</span>
+                  <span id="schemaValidBadge" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-500/20 text-emerald-300">
+                    <i data-lucide="check-circle-2" class="w-3 h-3"></i> Valid JSON
+                  </span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <button type="button" id="copySchemaBtn" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-medium transition-colors">
+                    <i data-lucide="copy" class="w-3.5 h-3.5"></i> Copy Script
+                  </button>
+                  <button type="button" id="downloadSchemaBtn" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-medium transition-colors">
+                    <i data-lucide="download" class="w-3.5 h-3.5"></i> .json
+                  </button>
+                </div>
+              </div>
+              <pre id="schemaCodeOutput" class="code-box p-4 text-xs font-mono text-sky-300 overflow-x-auto leading-relaxed whitespace-pre flex-1"></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 4: llms.txt & robots.txt Generator -->
+    <section id="tab-llms" class="tab-panel">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+        <div class="mb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+          <div>
+            <h2 class="text-2xl font-bold text-slate-900 dark:text-white">llms.txt, Robots.txt &amp; Sitemap.xml Generator</h2>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Create all three root-level files Google Search Console and AI crawlers look for when indexing your site.</p>
+          </div>
+          <div class="inline-flex rounded-xl bg-slate-200/70 dark:bg-slate-800 p-1 self-start sm:self-auto">
+            <button type="button" data-file-mode="llms" class="file-mode-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-slate-900 text-slate-900 dark:text-white shadow-sm">llms.txt</button>
+            <button type="button" data-file-mode="robots" class="file-mode-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-400">robots.txt</button>
+            <button type="button" data-file-mode="sitemap" class="file-mode-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-400">sitemap.xml</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- Editor -->
+          <div class="lg:col-span-6 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm">
+            <!-- llms.txt form -->
+            <div id="llmsForm" class="space-y-4">
+              <div>
+                <label for="llmsSiteName" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1">Site Name</label>
+                <input id="llmsSiteName" type="text" value="CiteLoom" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm focus:ring-2 focus:ring-indigo-500 outline-none" />
+              </div>
+              <div>
+                <label for="llmsSummary" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1">Short Site Summary</label>
+                <textarea id="llmsSummary" rows="2" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm focus:ring-2 focus:ring-indigo-500 outline-none resize-none">Free browser-based SEO and AI search optimization suite for building meta tags, JSON-LD schema, llms.txt files, and topical keyword clusters.</textarea>
+              </div>
+              <div>
+                <div class="flex items-center justify-between mb-2">
+                  <span class="text-sm font-medium text-slate-700 dark:text-slate-300">Key Pages &amp; Resources</span>
+                  <button type="button" id="addLlmsLinkBtn" class="inline-flex items-center gap-1 text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">
+                    <i data-lucide="plus" class="w-3.5 h-3.5"></i> Add page
+                  </button>
+                </div>
+                <div id="llmsLinksList" class="space-y-2.5"></div>
+              </div>
+            </div>
+
+            <!-- robots.txt form -->
+            <div id="robotsForm" class="hidden space-y-4">
+              <div>
+                <label for="robotsSitemap" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1">Sitemap URL</label>
+                <input id="robotsSitemap" type="url" value="https://citeloom.app/sitemap.xml" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm focus:ring-2 focus:ring-indigo-500 outline-none" />
+              </div>
+              <div>
+                <label for="robotsDisallow" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1">Disallowed Paths (one per line)</label>
+                <textarea id="robotsDisallow" rows="3" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm font-mono focus:ring-2 focus:ring-indigo-500 outline-none resize-none">/admin/
+/private/</textarea>
+              </div>
+              <div>
+                <span class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">AI &amp; Search Crawler Rules</span>
+                <div id="crawlerToggles" class="space-y-2"></div>
+              </div>
+            </div>
+
+            <!-- sitemap.xml form -->
+            <div id="sitemapForm" class="hidden space-y-4">
+              <div>
+                <label for="sitemapBaseUrl" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1">Live HTTPS Domain</label>
+                <input id="sitemapBaseUrl" type="url" value="https://citeloom.app" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm focus:ring-2 focus:ring-indigo-500 outline-none" />
+              </div>
+              <div>
+                <label for="sitemapPaths" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1">Page Paths to Index (one per line)</label>
+                <textarea id="sitemapPaths" rows="5" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm font-mono focus:ring-2 focus:ring-indigo-500 outline-none resize-none">/
+/serp-preview
+/schema-builder
+/llms-txt-generator
+/topic-clusters</textarea>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="sitemapChangefreq" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1">Change Frequency</label>
+                  <select id="sitemapChangefreq" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm focus:ring-2 focus:ring-indigo-500 outline-none">
+                    <option value="weekly" selected>weekly</option>
+                    <option value="monthly">monthly</option>
+                    <option value="daily">daily</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="sitemapLastmod" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1">Last Modified Date</label>
+                  <input id="sitemapLastmod" type="date" value="2026-12-19" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm focus:ring-2 focus:ring-indigo-500 outline-none" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Output -->
+          <div class="lg:col-span-6 flex flex-col">
+            <div class="bg-slate-900 text-slate-100 rounded-2xl border border-slate-800 overflow-hidden shadow-sm flex-1 flex flex-col">
+              <div class="flex items-center justify-between px-4 py-3 border-b border-slate-800 bg-slate-950/60">
+                <span id="fileOutputLabel" class="text-xs font-mono text-slate-300">/llms.txt</span>
+                <div class="flex items-center gap-2">
+                  <button type="button" id="copyFileBtn" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-medium transition-colors">
+                    <i data-lucide="copy" class="w-3.5 h-3.5"></i> Copy
+                  </button>
+                  <button type="button" id="downloadFileBtn" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-medium transition-colors">
+                    <i data-lucide="download" class="w-3.5 h-3.5"></i> Download
+                  </button>
+                </div>
+              </div>
+              <pre id="fileCodeOutput" class="code-box p-4 text-xs font-mono text-violet-300 overflow-x-auto leading-relaxed whitespace-pre flex-1"></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 5: Topic Cluster & Query Fan-Out Planner -->
+    <section id="tab-cluster" class="tab-panel">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+        <div class="mb-6">
+          <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Query Fan-Out &amp; Topic Cluster Planner</h2>
+          <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Modern AI search breaks one prompt into many sub-queries. Generate a complete topical map to cover every angle and earn citations.</p>
+        </div>
+
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm mb-6">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-end">
+            <div class="md:col-span-5">
+              <label for="clusterTopic" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1">Core Topic / Seed Keyword</label>
+              <input id="clusterTopic" type="text" value="personal budget tracker" placeholder="e.g., AI resume builder, solar calculator" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm focus:ring-2 focus:ring-indigo-500 outline-none" />
+            </div>
+            <div class="md:col-span-4">
+              <label for="clusterAudience" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1">Target Audience</label>
+              <select id="clusterAudience" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm focus:ring-2 focus:ring-indigo-500 outline-none">
+                <option value="beginners">Beginners &amp; Everyday Users</option>
+                <option value="small business owners">Small Business Owners</option>
+                <option value="creators and freelancers">Creators &amp; Freelancers</option>
+                <option value="developers">Developers &amp; Technical Teams</option>
+              </select>
+            </div>
+            <div class="md:col-span-3 flex gap-2">
+              <button type="button" id="generateClusterBtn" class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold transition-colors">
+                <i data-lucide="sparkles" class="w-4 h-4"></i> Build Cluster
+              </button>
+            </div>
+          </div>
+
+          <div class="mt-4 flex flex-wrap items-center gap-2">
+            <span class="text-xs font-medium text-slate-500 dark:text-slate-400">Quick presets:</span>
+            <button type="button" data-preset="personal budget tracker" class="preset-btn px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 hover:bg-indigo-50 dark:hover:bg-indigo-950/60 text-slate-700 dark:text-slate-300 transition-colors">Personal Budget Tracker</button>
+            <button type="button" data-preset="AI productivity tools" class="preset-btn px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 hover:bg-indigo-50 dark:hover:bg-indigo-950/60 text-slate-700 dark:text-slate-300 transition-colors">AI Productivity Tools</button>
+            <button type="button" data-preset="home solar calculator" class="preset-btn px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 hover:bg-indigo-50 dark:hover:bg-indigo-950/60 text-slate-700 dark:text-slate-300 transition-colors">Home Solar Calculator</button>
+            <button type="button" data-preset="resume ATS checker" class="preset-btn px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 hover:bg-indigo-50 dark:hover:bg-indigo-950/60 text-slate-700 dark:text-slate-300 transition-colors">Resume ATS Checker</button>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <div class="text-sm font-medium text-slate-700 dark:text-slate-300">
+            Showing <span id="clusterCount" class="font-bold text-indigo-600 dark:text-indigo-400">0</span> generated sub-queries
+          </div>
+          <div class="flex items-center gap-2">
+            <button type="button" id="copyClusterMdBtn" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-xs font-semibold transition-colors">
+              <i data-lucide="copy" class="w-3.5 h-3.5"></i> Copy Markdown
+            </button>
+            <button type="button" id="downloadClusterCsvBtn" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900 dark:bg-indigo-600 hover:bg-slate-800 dark:hover:bg-indigo-500 text-white text-xs font-semibold transition-colors">
+              <i data-lucide="download" class="w-3.5 h-3.5"></i> Export CSV
+            </button>
+          </div>
+        </div>
+
+        <div id="clusterResults" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500 dark:text-slate-400">
+      <div class="flex items-center gap-2">
+        <span class="font-semibold text-slate-700 dark:text-slate-200">CiteLoom</span>
+        <span>&bull;</span>
+        <span>Free SEO &amp; AI Search Optimization Toolkit</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-4">
+        <button type="button" data-nav="serp" class="hover:text-indigo-600 dark:hover:text-indigo-400">SERP Lab</button>
+        <button type="button" data-nav="schema" class="hover:text-indigo-600 dark:hover:text-indigo-400">Schema</button>
+        <button type="button" data-nav="llms" class="hover:text-indigo-600 dark:hover:text-indigo-400">llms.txt</button>
+        <button type="button" data-nav="cluster" class="hover:text-indigo-600 dark:hover:text-indigo-400">Topic Clusters</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Container -->
+  <div id="toastContainer" class="fixed bottom-4 right-4 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // ---------- Safe storage helpers ----------
+      function storageGet(key, fallback) {
+        try {
+          const val = window.localStorage.getItem(key);
+          return val !== null ? JSON.parse(val) : fallback;
+        } catch (err) {
+          return fallback;
+        }
+      }
+
+      function storageSet(key, value) {
+        try {
+          window.localStorage.setItem(key, JSON.stringify(value));
+        } catch (err) {
+          // Ignore storage restrictions
+        }
+      }
+
+      // ---------- HTML escaping helper ----------
+      function escapeHtml(str) {
+        return String(str == null ? '' : str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      // ---------- Toast notifications ----------
+      function showToast(message, type) {
+        const container = document.getElementById('toastContainer');
+        if (!container) return;
+        const el = document.createElement('div');
+        const bg = type === 'error'
+          ? 'bg-rose-600 text-white'
+          : 'bg-slate-900 dark:bg-indigo-600 text-white';
+        el.className = 'toast-enter pointer-events-auto px-4 py-2.5 rounded-xl text-xs font-semibold shadow-lg flex items-center gap-2 ' + bg;
+        el.textContent = message;
+        container.appendChild(el);
+        window.setTimeout(function () {
+          el.style.opacity = '0';
+          el.style.transform = 'translateY(6px)';
+          el.style.transition = 'all 0.2s ease';
+          window.setTimeout(function () {
+            if (el.parentNode) el.parentNode.removeChild(el);
+          }, 220);
+        }, 2400);
+      }
+
+      // ---------- Copy & Download helpers ----------
+      function copyText(text, label) {
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(function () {
+            showToast((label || 'Content') + ' copied to clipboard');
+          }).catch(function () {
+            fallbackCopy(text, label);
+          });
+        } else {
+          fallbackCopy(text, label);
+        }
+      }
+
+      function fallbackCopy(text, label) {
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.focus();
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          showToast((label || 'Content') + ' copied to clipboard');
+        } catch (err) {
+          showToast('Copy failed — please select and copy manually', 'error');
+        }
+      }
+
+      function downloadFile(filename, content, mimeType) {
+        try {
+          const blob = new Blob([content], { type: mimeType || 'text/plain;charset=utf-8' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = filename;
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+          showToast('Downloaded ' + filename);
+        } catch (err) {
+          showToast('Download failed in this preview', 'error');
+        }
+      }
+
+      // ---------- Icon helper ----------
+      function refreshIcons() {
+        if (window.lucide && typeof window.lucide.createIcons === 'function') {
+          window.lucide.createIcons();
+        }
+      }
+
+      // ---------- Theme toggle ----------
+      const savedTheme = storageGet('citeloom_theme', 'light');
+      if (savedTheme === 'dark') {
+        document.documentElement.classList.add('dark');
+      }
+      const themeToggle = document.getElementById('themeToggle');
+      if (themeToggle) {
+        themeToggle.addEventListener('click', function () {
+          const isDark = document.documentElement.classList.toggle('dark');
+          storageSet('citeloom_theme', isDark ? 'dark' : 'light');
+        });
+      }
+
+      // ---------- Navigation ----------
+      let activeTab = 'overview';
+      function switchTab(tabId) {
+        activeTab = tabId;
+        document.querySelectorAll('.tab-panel').forEach(function (p) {
+          p.classList.toggle('active', p.id === 'tab-' + tabId);
+        });
+        document.querySelectorAll('.nav-btn').forEach(function (btn) {
+          const isActive = btn.getAttribute('data-nav') === tabId;
+          btn.className = isActive
+            ? 'nav-btn px-3 py-1.5 rounded-lg text-sm font-semibold bg-white dark:bg-slate-800 text-indigo-600 dark:text-indigo-400 shadow-sm whitespace-nowrap transition-colors'
+            : 'nav-btn px-3 py-1.5 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white whitespace-nowrap transition-colors';
+        });
+        document.querySelectorAll('.mobile-nav-btn').forEach(function (btn) {
+          const isActive = btn.getAttribute('data-nav') === tabId;
+          btn.className = isActive
+            ? 'mobile-nav-btn text-left px-3 py-2 rounded-lg text-sm font-semibold bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400'
+            : 'mobile-nav-btn text-left px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-900';
+        });
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        if (mobileMenu) mobileMenu.classList.add('hidden');
+        if (mobileMenuBtn) mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      document.querySelectorAll('[data-nav]').forEach(function (el) {
+        el.addEventListener('click', function () {
+          switchTab(el.getAttribute('data-nav'));
+        });
+      });
+
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', function () {
+          const hidden = mobileMenu.classList.toggle('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', String(!hidden));
+        });
+      }
+
+      // ---------- Launch Checklist ----------
+      const checklistData = [
+        { id: 'host', title: 'Deploy to fast HTTPS hosting (Cloudflare Pages, Netlify, or Vercel)' },
+        { id: 'domain', title: 'Connect a unique, brandable custom domain name' },
+        { id: 'canonical', title: 'Update the canonical URL tag to your live HTTPS domain' },
+        { id: 'robots', title: 'Upload /robots.txt and /llms.txt to your site root' },
+        { id: 'sitemap', title: 'Create and upload /sitemap.xml listing your live URLs' },
+        { id: 'gsc', title: 'Verify domain ownership in Google Search Console & submit sitemap' },
+        { id: 'rich', title: 'Validate JSON-LD schema with Google Rich Results Test' }
+      ];
+      let checklistState = storageGet('citeloom_checklist', {});
+
+      function renderChecklist() {
+        const list = document.getElementById('checklistItems');
+        if (!list) return;
+        list.innerHTML = '';
+        let done = 0;
+        checklistData.forEach(function (item) {
+          const checked = Boolean(checklistState[item.id]);
+          if (checked) done += 1;
+          const li = document.createElement('li');
+          li.className = 'flex items-start gap-3 p-3 rounded-xl border transition-colors cursor-pointer ' +
+            (checked
+              ? 'bg-emerald-50/70 dark:bg-emerald-950/30 border-emerald-200 dark:border-emerald-800/60'
+              : 'bg-slate-50 dark:bg-slate-950 border-slate-200 dark:border-slate-800 hover:border-indigo-300 dark:hover:border-indigo-700');
+          li.innerHTML =
+            '<input type="checkbox" id="chk-' + item.id + '" ' + (checked ? 'checked' : '') + ' class="mt-0.5 w-4 h-4 rounded accent-emerald-600 cursor-pointer shrink-0" />' +
+            '<label for="chk-' + item.id + '" class="text-sm cursor-pointer select-none ' +
+            (checked ? 'line-through text-slate-500 dark:text-slate-400' : 'text-slate-800 dark:text-slate-200 font-medium') + '">' +
+            escapeHtml(item.title) + '</label>';
+          const chk = li.querySelector('input');
+          chk.addEventListener('change', function () {
+            checklistState[item.id] = chk.checked;
+            storageSet('citeloom_checklist', checklistState);
+            renderChecklist();
+          });
+          li.addEventListener('click', function (e) {
+            if (e.target.tagName !== 'INPUT' && e.target.tagName !== 'LABEL') {
+              chk.checked = !chk.checked;
+              checklistState[item.id] = chk.checked;
+              storageSet('citeloom_checklist', checklistState);
+              renderChecklist();
+            }
+          });
+          list.appendChild(li);
+        });
+        const pct = Math.round((done / checklistData.length) * 100);
+        const bar = document.getElementById('checklistProgressBar');
+        const pctEl = document.getElementById('overviewChecklistPct');
+        const cntEl = document.getElementById('overviewChecklistCount');
+        if (bar) bar.style.width = pct + '%';
+        if (pctEl) pctEl.textContent = pct + '%';
+        if (cntEl) cntEl.textContent = done + ' of ' + checklistData.length + ' steps done';
+      }
+
+      const resetChecklistBtn = document.getElementById('resetChecklistBtn');
+      if (resetChecklistBtn) {
+        resetChecklistBtn.addEventListener('click', function () {
+          checklistState = {};
+          storageSet('citeloom_checklist', checklistState);
+          renderChecklist();
+          showToast('Checklist reset');
+        });
+      }
+
+      // ---------- Tab 2: SERP & Meta Lab ----------
+      let previewMode = 'desktop';
+      function formatDisplayUrl(rawUrl) {
+        try {
+          const u = new URL(rawUrl.trim());
+          const path = u.pathname === '/' ? '' : ' › ' + u.pathname.replace(/^\/|\/$/g, '').split('/').join(' › ');
+          return u.origin + path;
+        } catch (err) {
+          return rawUrl.trim() || 'https://example.com';
+        }
+      }
+
+      function updateSerp() {
+        const title = (document.getElementById('serpTitle').value || '').trim();
+        const desc = (document.getElementById('serpDesc').value || '').trim();
+        const site = (document.getElementById('serpSiteName').value || '').trim();
+        const kw = (document.getElementById('serpKeyword').value || '').trim().toLowerCase();
+        const url = (document.getElementById('serpUrl').value || '').trim() || 'https://example.com';
+        const ogImg = (document.getElementById('serpOgImage').value || '').trim();
+
+        // Title bar
+        const titleCount = document.getElementById('titleCount');
+        const titleBar = document.getElementById('titleBar');
+        titleCount.textContent = title.length + ' / 60';
+        const tPct = Math.min(100, Math.round((title.length / 60) * 100));
+        titleBar.style.width = tPct + '%';
+        titleBar.className = 'h-full transition-all ' + (title.length >= 35 && title.length <= 60 ? 'bg-emerald-500' : title.length > 60 ? 'bg-rose-500' : 'bg-amber-500');
+
+        // Desc bar
+        const descCount = document.getElementById('descCount');
+        const descBar = document.getElementById('descBar');
+        descCount.textContent = desc.length + ' / 160';
+        const dPct = Math.min(100, Math.round((desc.length / 160) * 100));
+        descBar.style.width = dPct + '%';
+        descBar.className = 'h-full transition-all ' + (desc.length >= 110 && desc.length <= 160 ? 'bg-emerald-500' : desc.length > 160 ? 'bg-rose-500' : 'bg-amber-500');
+
+        // Audit checks
+        const checks = [
+          { ok: title.length >= 30 && title.length <= 60, label: 'Title length (30-60)' },
+          { ok: desc.length >= 100 && desc.length <= 160, label: 'Description length (100-160)' },
+          { ok: !kw || title.toLowerCase().includes(kw), label: 'Keyword in title' },
+          { ok: !kw || desc.toLowerCase().includes(kw), label: 'Keyword in description' },
+          { ok: /^https:\/\//i.test(url), label: 'HTTPS URL' }
+        ];
+        document.getElementById('serpAudit').innerHTML = checks.map(function (c) {
+          return '<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full font-medium ' +
+            (c.ok ? 'bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300' : 'bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300') + '">' +
+            (c.ok ? '&#10003;' : '&#9888;') + ' ' + escapeHtml(c.label) + '</span>';
+        }).join('');
+
+        // Preview rendering
+        const box = document.getElementById('serpPreviewBox');
+        const dispTitle = title.length > 62 ? title.slice(0, 60) + '...' : (title || 'Your Page Title');
+        const dispDesc = desc.length > 162 ? desc.slice(0, 159) + '...' : (desc || 'Add a compelling meta description to improve click-through rate.');
+        const dispUrl = formatDisplayUrl(url);
+
+        if (previewMode === 'social') {
+          box.innerHTML =
+            '<div class="max-w-md mx-auto rounded-xl border border-slate-200 dark:border-slate-700 overflow-hidden bg-slate-50 dark:bg-slate-900">' +
+            '  <div class="h-36 bg-gradient-to-br from-indigo-600 via-violet-600 to-slate-900 flex items-center justify-center p-4 text-center">' +
+            '    <div><p class="text-white font-extrabold text-xl tracking-tight">' + escapeHtml(site || 'YourBrand') + '</p>' +
+            '    <p class="text-indigo-100 text-xs mt-1">' + escapeHtml(dispUrl.split(' › ')[0]) + '</p></div>' +
+            '  </div>' +
+            '  <div class="p-3.5">' +
+            '    <p class="text-[11px] uppercase tracking-wider text-slate-500 dark:text-slate-400">' + escapeHtml(dispUrl.split(' › ')[0].replace(/^https?:\/\//, '')) + '</p>' +
+            '    <p class="text-sm font-bold text-slate-900 dark:text-white mt-0.5 line-clamp-2">' + escapeHtml(title || 'Your Page Title') + '</p>' +
+            '    <p class="text-xs text-slate-600 dark:text-slate-400 mt-1 line-clamp-2">' + escapeHtml(dispDesc) + '</p>' +
+            '  </div>' +
+            '</div>';
+        } else {
+          const widthClass = previewMode === 'mobile' ? 'max-w-sm mx-auto' : 'max-w-2xl';
+          box.innerHTML =
+            '<div class="' + widthClass + '">' +
+            '  <div class="flex items-center gap-2.5 mb-1.5">' +
+            '    <span class="w-7 h-7 rounded-full bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 flex items-center justify-center text-xs font-bold">' + escapeHtml((site || 'C').charAt(0).toUpperCase()) + '</span>' +
+            '    <div class="leading-tight min-w-0">' +
+            '      <p class="text-xs font-medium text-slate-800 dark:text-slate-200 truncate">' + escapeHtml(site || 'Your Website') + '</p>' +
+            '      <p class="text-[11px] text-slate-500 dark:text-slate-400 truncate">' + escapeHtml(dispUrl) + '</p>' +
+            '    </div>' +
+            '  </div>' +
+            '  <h3 class="text-lg font-medium text-blue-700 dark:text-blue-400 hover:underline leading-snug">' + escapeHtml(dispTitle) + '</h3>' +
+            '  <p class="text-sm text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">' + escapeHtml(dispDesc) + '</p>' +
+            '</div>';
+        }
+
+        // Generated HTML tags
+        const lines = [
+          '<title>' + title + '</title>',
+          '<meta name="description" content="' + desc.replace(/"/g, '&quot;') + '" />',
+          '<meta name="robots" content="index, follow, max-snippet:-1" />',
+          '<link rel="canonical" href="' + url + '" />',
+          '',
+          '<!-- Open Graph / Social -->',
+          '<meta property="og:type" content="website" />',
+          '<meta property="og:site_name" content="' + site.replace(/"/g, '&quot;') + '" />',
+          '<meta property="og:title" content="' + title.replace(/"/g, '&quot;') + '" />',
+          '<meta property="og:description" content="' + desc.replace(/"/g, '&quot;') + '" />',
+          '<meta property="og:url" content="' + url + '" />'
+        ];
+        if (ogImg) {
+          lines.push('<meta property="og:image" content="' + ogImg + '" />');
+        }
+        lines.push('', '<!-- Twitter / X -->', '<meta name="twitter:card" content="summary_large_image" />', '<meta name="twitter:title" content="' + title.replace(/"/g, '&quot;') + '" />', '<meta name="twitter:description" content="' + desc.replace(/"/g, '&quot;') + '" />');
+        document.getElementById('metaCodeOutput').textContent = lines.join('\n');
+      }
+
+      ['serpTitle', 'serpDesc', 'serpSiteName', 'serpKeyword', 'serpUrl', 'serpOgImage'].forEach(function (id) {
+        const el = document.getElementById(id);
+        if (el) el.addEventListener('input', updateSerp);
+      });
+
+      document.querySelectorAll('.preview-mode-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          previewMode = btn.getAttribute('data-preview-mode');
+          document.querySelectorAll('.preview-mode-btn').forEach(function (b) {
+            const active = b === btn;
+            b.className = active
+              ? 'preview-mode-btn px-2.5 py-1 rounded-md text-xs font-medium bg-white dark:bg-slate-900 shadow-sm text-slate-900 dark:text-white'
+              : 'preview-mode-btn px-2.5 py-1 rounded-md text-xs font-medium text-slate-600 dark:text-slate-400';
+          });
+          updateSerp();
+        });
+      });
+
+      document.getElementById('copyMetaBtn').addEventListener('click', function () {
+        copyText(document.getElementById('metaCodeOutput').textContent, 'Meta HTML');
+      });
+      document.getElementById('downloadMetaBtn').addEventListener('click', function () {
+        downloadFile('meta-tags.html', document.getElementById('metaCodeOutput').textContent, 'text/html');
+      });
+
+      // ---------- Tab 3: JSON-LD Schema Builder ----------
+      const schemaState = {
+        WebApplication: {
+          name: 'CiteLoom',
+          url: 'https://citeloom.app',
+          applicationCategory: 'SEOApplication',
+          description: 'Free browser-based AI search and SEO toolkit for meta tags, JSON-LD schema, llms.txt, and topical clusters.',
+          price: '0',
+          priceCurrency: 'USD'
+        },
+        Article: {
+          headline: 'How to Rank a Utility Website on Google in 2026',
+          author: 'CiteLoom Editorial',
+          datePublished: '2026-12-19',
+          url: 'https://citeloom.app/guides/rank-utility-site',
+          description: 'Step-by-step guide to technical SEO, schema markup, and llms.txt for interactive web apps.'
+        },
+        Organization: {
+          name: 'CiteLoom',
+          url: 'https://citeloom.app',
+          logo: 'https://citeloom.app/logo.png',
+          sameAs: 'https://github.com/citeloom'
+        },
+        FAQPage: {
+          faqs: [
+            { q: 'How do I submit my website to Google?', a: 'Verify your domain in Google Search Console and submit your sitemap.xml URL.' },
+            { q: 'Is JSON-LD recommended by Google?', a: 'Yes. Google recommends JSON-LD as the preferred structured data format.' }
+          ]
+        }
+      };
+
+      function renderSchemaFields() {
+        const type = document.getElementById('schemaType').value;
+        const container = document.getElementById('schemaDynamicFields');
+        const data = schemaState[type];
+        container.innerHTML = '';
+
+        if (type === 'FAQPage') {
+          const list = document.createElement('div');
+          list.className = 'space-y-3';
+          data.faqs.forEach(function (faq, idx) {
+            const card = document.createElement('div');
+            card.className = 'p-3.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 space-y-2';
+            card.innerHTML =
+              '<div class="flex items-center justify-between"><span class="text-xs font-semibold text-slate-500">Question ' + (idx + 1) + '</span>' +
+              (data.faqs.length > 1 ? '<button type="button" data-del-faq="' + idx + '" class="text-xs text-rose-500 hover:underline">Remove</button>' : '') + '</div>' +
+              '<input type="text" data-faq-q="' + idx + '" value="' + escapeHtml(faq.q) + '" placeholder="Enter question" class="w-full px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm outline-none focus:ring-2 focus:ring-indigo-500" />' +
+              '<textarea rows="2" data-faq-a="' + idx + '" placeholder="Enter answer" class="w-full px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm outline-none focus:ring-2 focus:ring-indigo-500 resize-none">' + escapeHtml(faq.a) + '</textarea>';
+            list.appendChild(card);
+          });
+          container.appendChild(list);
+
+          const addBtn = document.createElement('button');
+          addBtn.type = 'button';
+          addBtn.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 text-xs font-semibold hover:bg-indigo-100 dark:hover:bg-indigo-900/60 transition-colors';
+          addBtn.innerHTML = '<i data-lucide="plus" class="w-3.5 h-3.5"></i> Add FAQ item';
+          addBtn.addEventListener('click', function () {
+            data.faqs.push({ q: '', a: '' });
+            renderSchemaFields();
+            updateSchemaOutput();
+          });
+          container.appendChild(addBtn);
+
+          container.querySelectorAll('[data-faq-q]').forEach(function (inp) {
+            inp.addEventListener('input', function () {
+              data.faqs[Number(inp.getAttribute('data-faq-q'))].q = inp.value;
+              updateSchemaOutput();
+            });
+          });
+          container.querySelectorAll('[data-faq-a]').forEach(function (inp) {
+            inp.addEventListener('input', function () {
+              data.faqs[Number(inp.getAttribute('data-faq-a'))].a = inp.value;
+              updateSchemaOutput();
+            });
+          });
+          container.querySelectorAll('[data-del-faq]').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              data.faqs.splice(Number(btn.getAttribute('data-del-faq')), 1);
+              renderSchemaFields();
+              updateSchemaOutput();
+            });
+          });
+        } else {
+          Object.keys(data).forEach(function (key) {
+            const labelMap = {
+              name: 'Name',
+              url: 'Website / Page URL',
+              applicationCategory: 'Application Category',
+              description: 'Description',
+              price: 'Price (0 for free)',
+              priceCurrency: 'Currency Code',
+              headline: 'Article Headline',
+              author: 'Author Name',
+              datePublished: 'Date Published (YYYY-MM-DD)',
+              logo: 'Logo URL',
+              sameAs: 'Social / Profile URL'
+            };
+            const wrap = document.createElement('div');
+            const isTextarea = key === 'description';
+            wrap.innerHTML = '<label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1">' + escapeHtml(labelMap[key] || key) + '</label>' +
+              (isTextarea
+                ? '<textarea rows="2" data-schema-field="' + key + '" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm outline-none focus:ring-2 focus:ring-indigo-500 resize-none">' + escapeHtml(data[key]) + '</textarea>'
+                : '<input type="text" data-schema-field="' + key + '" value="' + escapeHtml(data[key]) + '" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm outline-none focus:ring-2 focus:ring-indigo-500" />');
+            const input = wrap.querySelector('[data-schema-field]');
+            input.addEventListener('input', function () {
+              data[key] = input.value;
+              updateSchemaOutput();
+            });
+            container.appendChild(wrap);
+          });
+        }
+        refreshIcons();
+      }
+
+      function buildSchemaJson() {
+        const type = document.getElementById('schemaType').value;
+        const d = schemaState[type];
+        if (type === 'WebApplication') {
+          return {
+            '@context': 'https://schema.org',
+            '@type': 'WebApplication',
+            name: d.name.trim(),
+            url: d.url.trim(),
+            applicationCategory: d.applicationCategory.trim(),
+            operatingSystem: 'All',
+            description: d.description.trim(),
+            offers: {
+              '@type': 'Offer',
+              price: d.price.trim() || '0',
+              priceCurrency: d.priceCurrency.trim() || 'USD'
+            }
+          };
+        }
+        if (type === 'Article') {
+          return {
+            '@context': 'https://schema.org',
+            '@type': 'Article',
+            headline: d.headline.trim(),
+            description: d.description.trim(),
+            author: { '@type': 'Person', name: d.author.trim() },
+            datePublished: d.datePublished.trim(),
+            mainEntityOfPage: d.url.trim()
+          };
+        }
+        if (type === 'Organization') {
+          return {
+            '@context': 'https://schema.org',
+            '@type': 'Organization',
+            name: d.name.trim(),
+            url: d.url.trim(),
+            logo: d.logo.trim(),
+            sameAs: d.sameAs.trim() ? [d.sameAs.trim()] : []
+          };
+        }
+        return {
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: d.faqs.filter(function (f) { return f.q.trim() && f.a.trim(); }).map(function (f) {
+            return {
+              '@type': 'Question',
+              name: f.q.trim(),
+              acceptedAnswer: { '@type': 'Answer', text: f.a.trim() }
+            };
+          })
+        };
+      }
+
+      function updateSchemaOutput() {
+        const obj = buildSchemaJson();
+        const json = JSON.stringify(obj, null, 2);
+        const out = '<script type="application/ld+json">\n' + json + '\n</scr' + 'ipt>';
+        document.getElementById('schemaCodeOutput').textContent = out;
+        try {
+          JSON.parse(json);
+          document.getElementById('schemaValidBadge').innerHTML = '<i data-lucide="check-circle-2" class="w-3 h-3"></i> Valid JSON';
+          refreshIcons();
+        } catch (err) {
+          document.getElementById('schemaValidBadge').textContent = 'Invalid JSON';
+        }
+      }
+
+      document.getElementById('schemaType').addEventListener('change', function () {
+        renderSchemaFields();
+        updateSchemaOutput();
+      });
+      document.getElementById('copySchemaBtn').addEventListener('click', function () {
+        copyText(document.getElementById('schemaCodeOutput').textContent, 'JSON-LD Script');
+      });
+      document.getElementById('downloadSchemaBtn').addEventListener('click', function () {
+        downloadFile('schema.json', JSON.stringify(buildSchemaJson(), null, 2), 'application/json');
+      });
+
+      // ---------- Tab 4: llms.txt & robots.txt ----------
+      let fileMode = 'llms';
+      const llmsLinks = [
+        { title: 'SERP & Meta Preview Lab', url: 'https://citeloom.app/#serp', desc: 'Live Google search snippet and Open Graph tag generator' },
+        { title: 'JSON-LD Schema Builder', url: 'https://citeloom.app/#schema', desc: 'Generate valid structured data for rich results' },
+        { title: 'Query Fan-Out Planner', url: 'https://citeloom.app/#cluster', desc: 'Build topical keyword clusters for AI Overviews' }
+      ];
+      const crawlers = [
+        { name: 'Googlebot', label: 'Google Search (Googlebot)', allowed: true },
+        { name: 'Google-Extended', label: 'Gemini / AI Grounding (Google-Extended)', allowed: true },
+        { name: 'GPTBot', label: 'OpenAI (GPTBot)', allowed: true },
+        { name: 'ClaudeBot', label: 'Anthropic (ClaudeBot)', allowed: true },
+        { name: 'PerplexityBot', label: 'Perplexity (PerplexityBot)', allowed: true }
+      ];
+
+      function renderLlmsLinks() {
+        const list = document.getElementById('llmsLinksList');
+        list.innerHTML = '';
+        llmsLinks.forEach(function (item, idx) {
+          const row = document.createElement('div');
+          row.className = 'p-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 space-y-2';
+          row.innerHTML =
+            '<div class="flex items-center justify-between gap-2">' +
+            '  <input type="text" data-llms-title="' + idx + '" value="' + escapeHtml(item.title) + '" placeholder="Page title" class="flex-1 px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs outline-none focus:ring-2 focus:ring-indigo-500" />' +
+            '  <button type="button" data-del-llms="' + idx + '" class="text-xs text-rose-500 hover:underline px-1">Delete</button>' +
+            '</div>' +
+            '<input type="url" data-llms-url="' + idx + '" value="' + escapeHtml(item.url) + '" placeholder="https://..." class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-mono outline-none focus:ring-2 focus:ring-indigo-500" />' +
+            '<input type="text" data-llms-desc="' + idx + '" value="' + escapeHtml(item.desc) + '" placeholder="Short description of this page" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs outline-none focus:ring-2 focus:ring-indigo-500" />';
+          list.appendChild(row);
+        });
+        list.querySelectorAll('[data-llms-title]').forEach(function (inp) {
+          inp.addEventListener('input', function () {
+            llmsLinks[Number(inp.getAttribute('data-llms-title'))].title = inp.value;
+            updateFileOutput();
+          });
+        });
+        list.querySelectorAll('[data-llms-url]').forEach(function (inp) {
+          inp.addEventListener('input', function () {
+            llmsLinks[Number(inp.getAttribute('data-llms-url'))].url = inp.value;
+            updateFileOutput();
+          });
+        });
+        list.querySelectorAll('[data-llms-desc]').forEach(function (inp) {
+          inp.addEventListener('input', function () {
+            llmsLinks[Number(inp.getAttribute('data-llms-desc'))].desc = inp.value;
+            updateFileOutput();
+          });
+        });
+        list.querySelectorAll('[data-del-llms]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            llmsLinks.splice(Number(btn.getAttribute('data-del-llms')), 1);
+            renderLlmsLinks();
+            updateFileOutput();
+          });
+        });
+      }
+
+      function renderCrawlerToggles() {
+        const wrap = document.getElementById('crawlerToggles');
+        wrap.innerHTML = '';
+        crawlers.forEach(function (c, idx) {
+          const row = document.createElement('label');
+          row.className = 'flex items-center justify-between p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 cursor-pointer';
+          row.innerHTML = '<span class="text-xs font-medium text-slate-700 dark:text-slate-300">' + escapeHtml(c.label) + '</span>' +
+            '<input type="checkbox" data-crawler="' + idx + '" ' + (c.allowed ? 'checked' : '') + ' class="w-4 h-4 rounded accent-indigo-600 cursor-pointer" />';
+          const chk = row.querySelector('input');
+          chk.addEventListener('change', function () {
+            crawlers[idx].allowed = chk.checked;
+            updateFileOutput();
+          });
+          wrap.appendChild(row);
+        });
+      }
+
+      function updateFileOutput() {
+        const label = document.getElementById('fileOutputLabel');
+        const out = document.getElementById('fileCodeOutput');
+        if (fileMode === 'llms') {
+          label.textContent = '/llms.txt';
+          const name = (document.getElementById('llmsSiteName').value || 'My Website').trim();
+          const summary = (document.getElementById('llmsSummary').value || '').trim();
+          const lines = ['# ' + name, '', '> ' + summary, '', '## Key Pages'];
+          llmsLinks.forEach(function (l) {
+            if (l.title.trim() || l.url.trim()) {
+              lines.push('- [' + (l.title.trim() || l.url.trim()) + '](' + (l.url.trim() || '#') + ')' + (l.desc.trim() ? ': ' + l.desc.trim() : ''));
+            }
+          });
+          out.textContent = lines.join('\n');
+        } else if (fileMode === 'robots') {
+          label.textContent = '/robots.txt';
+          const sitemap = (document.getElementById('robotsSitemap').value || '').trim();
+          const disallow = (document.getElementById('robotsDisallow').value || '').split('\n').map(function (s) { return s.trim(); }).filter(Boolean);
+          const blocks = ['User-agent: *', 'Allow: /'];
+          disallow.forEach(function (p) { blocks.push('Disallow: ' + p); });
+          crawlers.forEach(function (c) {
+            blocks.push('', 'User-agent: ' + c.name, c.allowed ? 'Allow: /' : 'Disallow: /');
+          });
+          if (sitemap) blocks.push('', 'Sitemap: ' + sitemap);
+          out.textContent = blocks.join('\n');
+        } else {
+          label.textContent = '/sitemap.xml';
+          const base = ((document.getElementById('sitemapBaseUrl').value || 'https://citeloom.app').trim()).replace(/\/+$/, '');
+          const paths = (document.getElementById('sitemapPaths').value || '/').split('\n').map(function (s) { return s.trim(); }).filter(Boolean);
+          const freq = document.getElementById('sitemapChangefreq').value || 'weekly';
+          const lastmod = document.getElementById('sitemapLastmod').value || '2026-12-19';
+          const entries = paths.map(function (rawPath, idx) {
+            const cleanPath = rawPath.startsWith('/') ? rawPath : '/' + rawPath;
+            const loc = escapeHtml(base + cleanPath);
+            const prio = idx === 0 ? '1.0' : '0.8';
+            return '  <url>\n    <loc>' + loc + '</loc>\n    <lastmod>' + escapeHtml(lastmod) + '</lastmod>\n    <changefreq>' + escapeHtml(freq) + '</changefreq>\n    <priority>' + prio + '</priority>\n  </url>';
+          });
+          out.textContent = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + entries.join('\n') + '\n</urlset>';
+        }
+      }
+
+      document.querySelectorAll('.file-mode-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          fileMode = btn.getAttribute('data-file-mode');
+          document.querySelectorAll('.file-mode-btn').forEach(function (b) {
+            const active = b === btn;
+            b.className = active
+              ? 'file-mode-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-slate-900 text-slate-900 dark:text-white shadow-sm'
+              : 'file-mode-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-400';
+          });
+          document.getElementById('llmsForm').classList.toggle('hidden', fileMode !== 'llms');
+          document.getElementById('robotsForm').classList.toggle('hidden', fileMode !== 'robots');
+          document.getElementById('sitemapForm').classList.toggle('hidden', fileMode !== 'sitemap');
+          updateFileOutput();
+        });
+      });
+
+      document.getElementById('addLlmsLinkBtn').addEventListener('click', function () {
+        llmsLinks.push({ title: 'New Guide', url: 'https://citeloom.app/guide', desc: 'Short summary' });
+        renderLlmsLinks();
+        updateFileOutput();
+      });
+      ['llmsSiteName', 'llmsSummary', 'robotsSitemap', 'robotsDisallow', 'sitemapBaseUrl', 'sitemapPaths', 'sitemapChangefreq', 'sitemapLastmod'].forEach(function (id) {
+        const el = document.getElementById(id);
+        if (el) el.addEventListener('input', updateFileOutput);
+        if (el && el.tagName === 'SELECT') el.addEventListener('change', updateFileOutput);
+      });
+      document.getElementById('copyFileBtn').addEventListener('click', function () {
+        const fname = fileMode === 'sitemap' ? 'sitemap.xml' : fileMode + '.txt';
+        copyText(document.getElementById('fileCodeOutput').textContent, fname);
+      });
+      document.getElementById('downloadFileBtn').addEventListener('click', function () {
+        const fname = fileMode === 'sitemap' ? 'sitemap.xml' : fileMode + '.txt';
+        const mime = fileMode === 'sitemap' ? 'application/xml' : 'text/plain';
+        downloadFile(fname, document.getElementById('fileCodeOutput').textContent, mime);
+      });
+
+      // ---------- Tab 5: Topic Cluster & Query Fan-Out ----------
+      let lastCluster = [];
+      function generateCluster() {
+        const rawTopic = (document.getElementById('clusterTopic').value || '').trim();
+        const topic = rawTopic || 'personal budget tracker';
+        const audience = document.getElementById('clusterAudience').value || 'beginners';
+        const year = new Date().getFullYear();
+
+        lastCluster = [
+          { intent: 'Informational', query: 'what is the best ' + topic + ' for ' + audience, format: 'Pillar Guide + Interactive Tool' },
+          { intent: 'Informational', query: topic + ' checklist and template ' + year, format: 'Downloadable Template' },
+          { intent: 'How-To', query: 'how to set up a ' + topic + ' step by step', format: 'Tutorial with HowTo Schema' },
+          { intent: 'How-To', query: 'how to avoid common mistakes with ' + topic, format: 'Expert Troubleshooting Page' },
+          { intent: 'Comparison', query: 'free vs paid ' + topic + ' comparison', format: 'Feature Comparison Table' },
+          { intent: 'Comparison', query: 'best ' + topic + ' alternatives for ' + audience, format: 'Curated Review Hub' },
+          { intent: 'Commercial', query: 'free online ' + topic + ' no signup required', format: 'Landing Page / Core Tool' },
+          { intent: 'FAQ / AI Fan-Out', query: 'is ' + topic + ' worth it in ' + year, format: 'FAQPage Schema Block' },
+          { intent: 'FAQ / AI Fan-Out', query: 'how long does it take to see results with ' + topic, format: 'Direct Answer Snippet' }
+        ];
+
+        const badgeColor = {
+          'Informational': 'bg-blue-50 text-blue-700 dark:bg-blue-950/60 dark:text-blue-300',
+          'How-To': 'bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300',
+          'Comparison': 'bg-violet-50 text-violet-700 dark:bg-violet-950/60 dark:text-violet-300',
+          'Commercial': 'bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300',
+          'FAQ / AI Fan-Out': 'bg-rose-50 text-rose-700 dark:bg-rose-950/60 dark:text-rose-300'
+        };
+
+        document.getElementById('clusterCount').textContent = String(lastCluster.length);
+        const grid = document.getElementById('clusterResults');
+        grid.innerHTML = '';
+        lastCluster.forEach(function (item) {
+          const card = document.createElement('div');
+          card.className = 'p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col justify-between gap-3';
+          card.innerHTML =
+            '<div>' +
+            '  <span class="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-semibold ' + (badgeColor[item.intent] || 'bg-slate-100 text-slate-700') + '">' + escapeHtml(item.intent) + '</span>' +
+            '  <h3 class="mt-2.5 text-sm font-bold text-slate-900 dark:text-white leading-snug">' + escapeHtml(item.query) + '</h3>' +
+            '</div>' +
+            '<div class="flex items-center justify-between pt-2 border-t border-slate-100 dark:border-slate-800">' +
+            '  <span class="text-[11px] font-medium text-slate-500 dark:text-slate-400">' + escapeHtml(item.format) + '</span>' +
+            '  <button type="button" class="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline shrink-0">Copy</button>' +
+            '</div>';
+          card.querySelector('button').addEventListener('click', function () {
+            copyText(item.query, 'Query');
+          });
+          grid.appendChild(card);
+        });
+      }
+
+      document.getElementById('generateClusterBtn').addEventListener('click', generateCluster);
+      document.getElementById('clusterTopic').addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') generateCluster();
+      });
+      document.getElementById('clusterAudience').addEventListener('change', generateCluster);
+      document.querySelectorAll('.preset-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.getElementById('clusterTopic').value = btn.getAttribute('data-preset');
+          generateCluster();
+        });
+      });
+      document.getElementById('copyClusterMdBtn').addEventListener('click', function () {
+        const topic = (document.getElementById('clusterTopic').value || 'Topic').trim();
+        const md = ['# Topic Cluster: ' + topic, ''].concat(lastCluster.map(function (c) {
+          return '- **' + c.intent + '**: ' + c.query + ' _(' + c.format + ')_';
+        })).join('\n');
+        copyText(md, 'Cluster Markdown');
+      });
+      document.getElementById('downloadClusterCsvBtn').addEventListener('click', function () {
+        const rows = [['Intent', 'Query', 'Recommended Format']].concat(lastCluster.map(function (c) {
+          return [c.intent, c.query, c.format];
+        }));
+        const csv = rows.map(function (r) {
+          return r.map(function (cell) { return '"' + String(cell).replace(/"/g, '""') + '"'; }).join(',');
+        }).join('\n');
+        downloadFile('topic-cluster.csv', csv, 'text/csv;charset=utf-8');
+      });
+
+      // ---------- Init ----------
+      switchTab('overview');
+      renderChecklist();
+      updateSerp();
+      renderSchemaFields();
+      updateSchemaOutput();
+      renderLlmsLinks();
+      renderCrawlerToggles();
+      updateFileOutput();
+      generateCluster();
+      refreshIcons();
+    })();
+  </script>
+</body>
+</html>
